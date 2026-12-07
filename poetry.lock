@@ -1002,13 +1002,13 @@ files = [
 
 [[package]]
 name = "twitchapi"
-version = "4.6.0"
+version = "4.6.1"
 description = "A Python 3.7+ implementation of the Twitch Helix API, EventSub and Chat"
 optional = false
 python-versions = "*"
 files = [
-    {file = "twitchapi-4.6.0-py3-none-any.whl", hash = "sha256:3d34e00e93fe04bc54616102f8af885de4ce9b3f6e4012f0666a0ca59dd79062"},
-    {file = "twitchapi-4.6.0.tar.gz", hash = "sha256:ad4b15ee13a5884dddb793a846c759c526247de581e9142d154d735856e12c15"},
+    {file = "twitchapi-4.6.1-py3-none-any.whl", hash = "sha256:be75f80f4b15c533313e03c0a7aa338949cda0fbc356ae363df2af9d2e220223"},
+    {file = "twitchapi-4.6.1.tar.gz", hash = "sha256:39d39707524ad67bef8efbf9dfa6a3d40bbb70fdcf5347f20b44ff92fe7fae5f"},
 ]
 
 [package.dependencies]
